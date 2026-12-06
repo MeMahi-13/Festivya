@@ -44,7 +44,7 @@ const BookingsRow = ({ booking, index }) => {
       <td>
         <button
           onClick={handleViewDetails}
-          className="btn btn-md bg-pink-200 hover:bg-pink-300 text-black dark:bg-pink-700 dark:text-white dark:hover:bg-pink-600 transition"
+          className="btn btn-md bg-slate-200 hover:bg-teal-300 text-black dark:bg-teal-800 dark:text-white dark:hover:bg-teal-700 transition"
         >
           View Details
         </button>

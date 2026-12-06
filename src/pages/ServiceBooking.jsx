@@ -52,7 +52,7 @@ export default function ServiceBooking() {
   };
 
   return (
-    <div className="pt-20 font-roboto min-h-screen px-8 py-8 bg-pink-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+    <div className="pt-20 font-roboto min-h-screen px-8 py-8 bg-slate-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
       <div className="flex justify-end">
 
       </div>
@@ -65,7 +65,7 @@ export default function ServiceBooking() {
             {[_id, providerName, price, user.email].map((val, idx) => (
               <div key={idx}>
                 <input
-                  className="input w-full bg-pink-200 dark:bg-green-700 border-pink-300 dark:border-gray-600"
+                  className="input w-full bg-slate-200 dark:bg-green-700 border-teal-300 dark:border-gray-600"
                   value={val}
                 />
               </div>
@@ -100,7 +100,7 @@ export default function ServiceBooking() {
 
           <button
             type="submit"
-            className="w-full py-2 bg-pink-500 hover:bg-pink-600 text-white font-semibold rounded transition"
+            className="w-full py-2 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded transition"
           >
             Purchase
           </button>

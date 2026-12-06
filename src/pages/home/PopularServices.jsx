@@ -7,7 +7,7 @@ const PopularServices = ({ servicesPromise }) => {
 
   return (
     <div className="py-12 bg-white dark:bg-base-200">
-      <h1 className="py-10 text-4xl text-center font-bold text-pink-950 dark:text-white">
+      <h1 className="py-10 text-4xl text-center font-bold text-slate-950 dark:text-white">
         Our Popular Services
       </h1>
 
@@ -19,7 +19,7 @@ const PopularServices = ({ servicesPromise }) => {
 
       <div className="flex justify-center mt-8">
         <Link to="/all-services">
-          <button className="px-6 py-3 bg-pink-500 hover:bg-pink-600 text-white font-semibold rounded-md transition">
+          <button className="px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded-md transition">
             View All Services
           </button>
         </Link>

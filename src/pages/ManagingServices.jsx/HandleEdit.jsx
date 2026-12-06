@@ -60,12 +60,12 @@ const HandleEdit = ({ service, isOpen, onClose, onUpdate }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 bg-pink-300 dark:bg-black bg-opacity-50 flex items-center justify-center">
+    <div className="fixed inset-0 z-50 bg-teal-300 dark:bg-black bg-opacity-50 flex items-center justify-center">
       <div className="bg-white dark:bg-black p-6 rounded-xl w-full max-w-md">
         <h2 className="text-xl font-bold mb-4">Edit Service</h2>
         <form onSubmit={handleSubmit} className="space-y-3">
           <input
-            className="bg-pink-100 dark:bg-black text-black dark:text-white input input-bordered w-full border-2 border-black"
+            className="bg-slate-100 dark:bg-black text-black dark:text-white input input-bordered w-full border-2 border-black"
             type="text"
             name="serviceName"
             value={formData.serviceName}
@@ -74,7 +74,7 @@ const HandleEdit = ({ service, isOpen, onClose, onUpdate }) => {
             required
           />
           <input
-            className="input bg-pink-200 dark:bg-black text-black dark:text-white border-2 border-black input-bordered w-full"
+            className="input bg-slate-200 dark:bg-black text-black dark:text-white border-2 border-black input-bordered w-full"
             type="number"
             name="price"
             value={formData.price}
@@ -83,7 +83,7 @@ const HandleEdit = ({ service, isOpen, onClose, onUpdate }) => {
             required
           />
           <input
-            className="bg-pink-100 dark:bg-black text-black dark:text-white border-2 border-black input input-bordered w-full"
+            className="bg-slate-100 dark:bg-black text-black dark:text-white border-2 border-black input input-bordered w-full"
             type="text"
             name="area"
             value={formData.area}

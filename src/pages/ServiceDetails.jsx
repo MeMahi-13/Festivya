@@ -29,7 +29,7 @@ const ServiceDetails = () => {
               {serviceName}
             </h1>
 
-            <p className="text-xl text-pink-600 dark:text-pink-300 font-semibold mb-6">
+            <p className="text-xl text-teal-700 dark:text-teal-300 font-semibold mb-6">
               {price}
             </p>
 
@@ -54,7 +54,7 @@ const ServiceDetails = () => {
             </div>
 
             <Link to={`/bookings/${_id}`}>
-              <button className="w-full md:w-auto px-6 py-3 bg-pink-500 hover:bg-pink-600 text-white font-semibold rounded shadow-md transition">
+              <button className="w-full md:w-auto px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded shadow-md transition">
                 Book Now
               </button>
             </Link>

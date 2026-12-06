@@ -18,7 +18,7 @@ justify-center"
                     </h1>
                     <h2 className="text-xl md:text-3xl font-bold mb-6">
                         The Easy Way to Plan Your{' '}
-                        <span className="text-pink-600 font-bold">
+                        <span className="text-teal-700 font-bold">
                             <Typewriter
                                 words={['Dream', 'Perfect', 'Magical', 'Beautiful']}
                                 loop={true}
@@ -41,14 +41,14 @@ justify-center"
                             required
                         />
                         <Link to="auth/login">
-                            <button className="btn join-item  bg-pink-200 dark:bg-pink-700 text-black dark:text-white  hover:bg-pink-300 text-lg px-10 py-8 rounded-r-md transition-colors duration-200">
+                            <button className="btn join-item  bg-slate-200 dark:bg-teal-800 text-black dark:text-white  hover:bg-teal-300 text-lg px-10 py-8 rounded-r-md transition-colors duration-200">
                                 Start Planning
                             </button>
                         </Link>
                     </div>
                     <p className="text-md">
                         Already have an account?{" "}
-                        <Link to="/auth/login" className="text-pink-600 font-semibold hover:underline">
+                        <Link to="/auth/login" className="text-teal-700 font-semibold hover:underline">
                             Sign in
                         </Link>
 

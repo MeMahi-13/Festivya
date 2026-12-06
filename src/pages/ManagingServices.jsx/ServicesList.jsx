@@ -26,7 +26,7 @@ const ServicesList = ({ servicesCreatedByPromise }) => {
       ) : (
         <div className="overflow-x-auto">
           <table className="table table-zebra w-full">
-            <thead className="bg-pink-200 text-black dark:bg-gray-700 dark:text-white">
+            <thead className="bg-slate-200 text-black dark:bg-gray-700 dark:text-white">
               <tr>
                 <th>#</th>
                 <th>Service Name</th>

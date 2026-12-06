@@ -66,7 +66,7 @@ const Blog = () => {
           placeholder="Search blogs by title..."
           value={searchText}
           onChange={(e) => setSearchText(e.target.value)}
-          className="border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-black dark:text-white placeholder-gray-500 dark:placeholder-gray-400 rounded-md px-4 py-2 w-full max-w-lg focus:outline-none focus:ring-2 focus:ring-pink-400"
+          className="border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-black dark:text-white placeholder-gray-500 dark:placeholder-gray-400 rounded-md px-4 py-2 w-full max-w-lg focus:outline-none focus:ring-2 focus:ring-teal-400"
         />
       </div>
 

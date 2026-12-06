@@ -73,7 +73,7 @@ const Testimonials = () => {
   return (
     <section className="bg-gray-100 dark:bg-gray-900 py-12 px-4 transition-colors duration-500">
       <div className="max-w-xl mx-auto text-center mb-8">
-        <h2 className=" text-4xl font-bold text-pink-950 dark:text-white">
+        <h2 className=" text-4xl font-bold text-slate-950 dark:text-white">
           What Our Clients Say
         </h2>
       </div>
@@ -93,7 +93,7 @@ const Testimonials = () => {
             <img
               src={t.image}
               alt={t.name}
-              className="w-32 h-32 rounded-full object-cover mb-6 border-4 border-pink-300 dark:border-pink-500"
+              className="w-32 h-32 rounded-full object-cover mb-6 border-4 border-teal-300 dark:border-teal-600"
             />
             <h3 className="text-2xl font-bold mb-2 text-gray-900 dark:text-gray-100">
               {t.name}
@@ -101,7 +101,7 @@ const Testimonials = () => {
             <p className="text-gray-700 dark:text-gray-300 italic mb-4">
               {t.description}
             </p>
-            <p className="text-sm font-medium text-pink-600 dark:text-pink-400 mb-6">
+            <p className="text-sm font-medium text-teal-700 dark:text-teal-400 mb-6">
               Duration: {t.duration}
             </p>
           </motion.div>
@@ -111,14 +111,14 @@ const Testimonials = () => {
           <button
             onClick={prev}
             aria-label="Previous program"
-            className="px-4 py-2 bg-pink-200 dark:bg-pink-700 text-black dark:text-white rounded-full hover:bg-pink-300 dark:hover:bg-pink-600 transition"
+            className="px-4 py-2 bg-slate-200 dark:bg-teal-800 text-black dark:text-white rounded-full hover:bg-teal-300 dark:hover:bg-teal-700 transition"
           >
             ←
           </button>
           <button
             onClick={next}
             aria-label="Next program"
-            className="px-4 py-2 bg-pink-200 dark:bg-pink-700 text-black dark:text-white rounded-full hover:bg-pink-300 dark:hover:bg-pink-600 transition"
+            className="px-4 py-2 bg-slate-200 dark:bg-teal-800 text-black dark:text-white rounded-full hover:bg-teal-300 dark:hover:bg-teal-700 transition"
           >
             →
           </button>

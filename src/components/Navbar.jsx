@@ -102,7 +102,7 @@ const userLinks = (
     <li tabIndex={0}>
       <details ref={dashboardDetailsRef}>
         <summary className="cursor-pointer">Dashboard</summary>
-        <ul className="p-2 bg-pink-100 dark:bg-pink-700 rounded-md shadow z-[100]">
+        <ul className="p-2 bg-slate-100 dark:bg-teal-800 rounded-md shadow z-[100]">
           <li>
             <Link to="/addService" onClick={handleLinkClick}>
               Add Service
@@ -131,7 +131,7 @@ const userLinks = (
 
    
   return (
-    <div className="font-roboto fixed top-0 z-50 navbar bg-pink-200 dark:bg-pink-900 font-bold text-md text-black dark:text-white shadow-sm px-4">
+    <div className="font-roboto fixed top-0 z-50 navbar bg-slate-200 dark:bg-slate-900 font-bold text-md text-black dark:text-white shadow-sm px-4">
       <div className="navbar-start">
         <div className={`dropdown ${mobileMenuOpen ? "dropdown-open" : ""}`} ref={dropdownRef}>
           <label tabIndex={0} className="btn btn-ghost lg:hidden" onClick={handleToggle}>
@@ -146,7 +146,7 @@ const userLinks = (
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" />
             </svg>
           </label>
-          <ul className="menu menu-sm dropdown-content mt-3 w-52 p-2 shadow rounded-box dark:bg-pink-50 bg-pink-900 z-[100]">
+          <ul className="menu menu-sm dropdown-content mt-3 w-52 p-2 shadow rounded-box bg-white dark:bg-slate-800 z-[100]">
             {user ? userLinks : guestLinks}
             {user && (
               <li className="mt-2">
@@ -159,7 +159,7 @@ const userLinks = (
         </div>
         <Link
           to="/"
-          className="text-5xl font-bold  text-pink-900 dark:text-pink-200 font-kapakana"
+          className="text-5xl font-bold  text-slate-900 dark:text-slate-200 font-kapakana"
           onClick={handleLinkClick}
         >
           Festivya

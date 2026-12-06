@@ -55,9 +55,9 @@ const PackageOffers = () => {
   };
 
   return (
-    <section className="py-12 bg-pink-100 text-black dark:bg-base-200 dark:text-white">
+    <section className="py-12 bg-slate-100 text-black dark:bg-base-200 dark:text-white">
       <div className="max-w-7xl mx-auto text-center mb-10">
-        <h2 className="text-3xl text-pink-950 dark:text-white font-bold">Our Package Offers</h2>
+        <h2 className="text-3xl text-slate-950 dark:text-white font-bold">Our Package Offers</h2>
         <p className="text-black dark:text-white mt-2">
           Choose the best plan for your service needs.
         </p>
